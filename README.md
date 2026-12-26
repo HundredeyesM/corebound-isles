@@ -1,8 +1,8 @@
 # Corebound Isles
 
 [![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/kek-kek-kek/corebound-isles/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/kek-kek-kek/corebound-isles/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/HundredeyesM/corebound-isles/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/HundredeyesM/corebound-isles/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 An original offline open-world island game for desktop browser, entered in the
 [make.fun "Make the best open world game" bounty](https://make.fun/bounty/best-open-world-game-20261224-0000).
